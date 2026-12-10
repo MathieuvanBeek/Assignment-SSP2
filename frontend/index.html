@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>South Park Messenger</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>South Park Messenger</h1>
+      <p>Send a message to the town mailbox.</p>
+      <form id="message-form">
+        <label for="author">Character</label>
+        <select id="author" name="author">
+          <option>Cartman</option>
+          <option>Stan</option>
+          <option>Kyle</option>
+          <option>Kenny</option>
+          <option>Chef</option>
+        </select>
+
+        <label for="body">Message</label>
+        <textarea id="body" name="body" rows="4" placeholder="Write something funny..." required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
